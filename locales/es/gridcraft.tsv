@@ -35,3 +35,1124 @@
 	Blue-White-Red Scale	Escala azul-blanco-rojo
 	White-Green Scale	Escala blanco-verde
 	Duplicate Values	Valores duplicados
+
+# GridCraft interface (rows other locales had and es lacked); listed in drafts/es/gridcraft.tsv
+	Paste Values	Pegar valores
+	Paste Formulas	Pegar fórmulas
+	Paste Formatting	Pegar formato
+	Transpose	Transponer
+	Paste Link	Pegar vínculo
+	Paste Special…	Pegado especial…
+	Insert Copied Cells	Insertar celdas copiadas
+	Insert Copied Cells…	Insertar celdas copiadas…
+	Insert Cut Cells	Insertar celdas cortadas
+	Insert Paste	Insertar y pegar
+	Format Painter (double-click to keep it on)	Copiar formato (doble clic para mantenerlo activo)
+	Double Underline	Doble subrayado
+	Wrap Text	Ajustar texto
+	Merge & Center	Combinar y centrar
+	Merge Across	Combinar horizontalmente
+	Unmerge Cells	Separar celdas
+	Fill Color	Color de relleno
+	Font Color	Color de fuente
+	Top\nAlign	Alinear\narriba
+	Middle\nAlign	Alinear en\nel medio
+	Bottom\nAlign	Alinear\nabajo
+	Vertical Text	Texto vertical
+	Decrease Indent	Disminuir sangría
+	Increase Indent	Aumentar sangría
+Page Layout	Orientation	Orientación
+	Angle Counterclockwise	Ángulo en sentido antihorario
+	Angle Clockwise	Ángulo en sentido horario
+	Rotate Text Up	Girar texto hacia arriba
+	Rotate Text Down	Girar texto hacia abajo
+	Accounting Number Format	Formato de número de contabilidad
+	Percent Style	Estilo porcentual
+	Comma Style	Estilo de millares
+	Increase Decimal	Aumentar decimales
+	Decrease Decimal	Disminuir decimales
+	More Accounting Formats…	Más formatos de contabilidad…
+	Conditional\nFormatting	Formato\ncondicional
+	Conditional Formatting	Formato condicional
+	Format\nas Table	Dar formato\ncomo tabla
+	Cell\nStyles	Estilos de\ncelda
+	Format Cells…	Formato de celdas…
+	Format Cell Alignment…	Formato de alineación de celdas…
+	Format\nPane	Panel de\nformato
+	Insert Cells…	Insertar celdas…
+	Delete Cells…	Eliminar celdas…
+	Insert Sheet Rows	Insertar filas de hoja
+	Insert Sheet Columns	Insertar columnas de hoja
+	Delete Sheet Rows	Eliminar filas de hoja
+	Delete Sheet Columns	Eliminar columnas de hoja
+	Row Height…	Alto de fila…
+	AutoFit Row Height	Autoajustar alto de fila
+	Column Width…	Ancho de columna…
+	AutoFit Column Width	Autoajustar ancho de columna
+	Default Width…	Ancho predeterminado…
+	Hide Rows	Ocultar filas
+	Unhide Rows	Mostrar filas
+	Hide Columns	Ocultar columnas
+	Unhide Columns	Mostrar columnas
+	Lock Cell	Bloquear celda
+	Clear Formats	Borrar formatos
+	Clear Contents	Borrar contenido
+	Clear Comments and Notes	Borrar comentarios y notas
+	Clear Hyperlinks	Borrar hipervínculos
+	AutoSum	Autosuma
+	Flash\nFill	Relleno\nrápido
+	Flash Fill	Relleno rápido
+	Clear Print Area	Borrar área de impresión
+	Find &\nSelect	Buscar y\nseleccionar
+	Replace…	Reemplazar…
+	Go To…	Ir a…
+	Go To Special…	Ir a especial…
+	PivotTable	Tabla dinámica
+	Recommended\nCharts	Gráficos\nrecomendados
+	Pictures	Imágenes
+	Icons	Iconos
+	Text\nBox	Cuadro de\ntexto
+	New\nComment	Nuevo\ncomentario
+	New Note	Nueva nota
+	Show/Hide Note	Mostrar u ocultar nota
+	Header &\nFooter	Encabezado y\npie de página
+	Text to\nColumns	Texto en\ncolumnas
+	Sparklines	Minigráficos
+	Checkbox	Casilla
+	Insert checkboxes in the selected cells	Insertar casillas en las celdas seleccionadas
+	Header & Footer	Encabezado y pie de página
+	Draw with ink	Dibujar con tinta
+	Ink to\nShape	Tinta a\nforma
+	Select\nObjects	Seleccionar\nobjetos
+	Themes	Temas
+	Print\nArea	Área de\nimpresión
+	Set Print Area	Establecer área de impresión
+	Breaks	Saltos
+	Insert Page Break	Insertar salto de página
+	Remove Page Break	Quitar salto de página
+	Reset All Page Breaks	Restablecer todos los saltos de página
+	Print\nTitles	Imprimir\ntítulos
+	Sheet\nRight-to-Left	Hoja de derecha\na izquierda
+	Sheet Right-to-Left	Hoja de derecha a izquierda
+	Narrow	Estrecho
+	Wide	Ancho
+	Custom Margins…	Márgenes personalizados…
+	Insert\nFunction	Insertar\nfunción
+	Name\nManager	Administrador\nde nombres
+	Define Name	Definir nombre
+	Use in Formula	Usar en la fórmula
+	Create from Selection	Crear desde la selección
+	Trace Precedents	Rastrear precedentes
+	Trace Dependents	Rastrear dependientes
+	Remove Arrows	Quitar flechas
+	Show Formulas	Mostrar fórmulas
+	Error Checking	Comprobación de errores
+	Evaluate Formula	Evaluar fórmula
+	Watch Window	Ventana Inspección
+	Calculation\nOptions	Opciones\nde cálculo
+	Calculate Now	Calcular ahora
+	Calculate Sheet	Calcular hoja
+	Automatic Except for Data Tables	Automático excepto para tablas de datos
+	Sort &\nFilter	Ordenar y\nfiltrar
+	Sort A to Z	Ordenar de A a Z
+	Sort Z to A	Ordenar de Z a A
+	Custom Sort…	Orden personalizado…
+	Reapply	Volver a aplicar
+	Get Data\n(Text/CSV)	Obtener datos\n(texto/CSV)
+	Remove\nDuplicates	Quitar\nduplicados
+	Data\nValidation	Validación\nde datos
+	Data Validation	Validación de datos
+	Data Validation…	Validación de datos…
+	Circle Invalid Data	Rodear con un círculo datos no válidos
+	Clear Validation	Borrar validación
+	Show Detail	Mostrar detalle
+	Hide Detail	Ocultar detalle
+	Data\nAnalysis	Análisis\nde datos
+	Data Analysis	Análisis de datos
+	Solver	Solucionador
+	What-If\nAnalysis	Análisis de\nhipótesis
+	Data Table…	Tabla de datos…
+	Scenario Manager…	Administrador de escenarios…
+	Goal Seek…	Buscar objetivo…
+	Forecast\nSheet	Hoja de\nprevisión
+	Check\nAccessibility	Comprobar\naccesibilidad
+	Threaded Comments	Comentarios en hilo
+	Show\nComments	Mostrar\ncomentarios
+	Previous Comment	Comentario anterior
+	Next Comment	Comentario siguiente
+	Show All Notes	Mostrar todas las notas
+	Convert to Comments	Convertir en comentarios
+	Protect\nWorkbook	Proteger\nlibro
+	Allow Edit\nRanges	Permitir editar\nrangos
+	Allow Edit Ranges	Permitir editar rangos
+	Unprotect\nSheet	Desproteger\nhoja
+	Protect Sheet…	Proteger hoja…
+	Notes	Notas
+	Page Break\nPreview	Vista previa de\nsalto de página
+	Page\nLayout	Diseño de\npágina
+	Formula Bar	Barra de fórmulas
+	Gridlines	Líneas de cuadrícula
+	100%	100 %
+	Zoom to\nSelection	Zoom a la\nselección
+	Freeze\nPanes	Inmovilizar\npaneles
+	Freeze Panes	Inmovilizar paneles
+	Freeze Top Row	Inmovilizar fila superior
+	Freeze First Column	Inmovilizar primera columna
+	Unfreeze Panes	Movilizar paneles
+	Dark Mode	Modo oscuro
+	Display theme	Tema de visualización
+	Animations	Animaciones
+	Glide the selection outline to the cell you move to instead of jumping there	Deslizar el contorno de la selección hasta la celda a la que te mueves en lugar de saltar a ella
+	Interface size	Tamaño de la interfaz
+	Drag to freeze columns	Arrastra para inmovilizar columnas
+	Drag to freeze rows	Arrastra para inmovilizar filas
+	Command\nPalette	Paleta de\ncomandos
+	Agent\nControl	Control de\nagentes
+	Action\nJournal	Diario de\nacciones
+	About\nGridCraft	Acerca de\nGridCraft
+	Add Chart\nElement	Añadir elemento\nde gráfico
+	Change\nChart Type	Cambiar tipo\nde gráfico
+	Switch\nRow/Column	Cambiar entre\nfilas y columnas
+	Select\nData	Seleccionar\ndatos
+	Data Labels: None	Etiquetas de datos: ninguna
+	Data Labels: Show	Etiquetas de datos: mostrar
+	Legend: None	Leyenda: ninguna
+	Legend: Bottom	Leyenda: abajo
+	Legend: Top	Leyenda: arriba
+	Legend: Right	Leyenda: derecha
+	Gridlines: None	Líneas de cuadrícula: ninguna
+	Gridlines: Show	Líneas de cuadrícula: mostrar
+	Chart\nTitle	Título del\ngráfico
+	Delete\nChart	Eliminar\ngráfico
+	Convert\nto Range	Convertir\nen rango
+	Table\nStyles	Estilos\nde tabla
+	Top 10 Items	10 elementos superiores
+	Top 10%	10 % superior
+	Bottom 10 Items	10 elementos inferiores
+	Bottom 10%	10 % inferior
+	Above Average	Por encima del promedio
+	Below Average	Por debajo del promedio
+	Clear Rules from Entire Sheet	Borrar reglas de toda la hoja
+	Clear Rules from Selected Cells	Borrar reglas de las celdas seleccionadas
+	Constants	Constantes
+	Data Bars	Barras de datos
+	Color Scales	Escalas de color
+	Icon Sets	Conjuntos de iconos
+	Page Layout	Diseño de página
+	Formulas	Fórmulas
+	Table Design	Diseño de tabla
+	Chart Design	Diseño de gráfico
+	Select destination and press Enter or choose Paste	Selecciona el destino y pulsa Intro o elige Pegar
+	Currency	Moneda
+	Accounting	Contabilidad
+	Fraction	Fracción
+	Scientific	Científica
+	Short Date	Fecha corta
+	Long Date	Fecha larga
+	More Number Formats…	Más formatos de número…
+	Financial	Financieras
+	Logical	Lógicas
+Sheet Options	View	Ver
+	Click to add data	Haz clic para añadir datos
+	Add header	Añadir encabezado
+	Add footer	Añadir pie de página
+	Header	Encabezado
+	Footer	Pie de página
+	Page\nNumber	Número de\npágina
+	Number\nof Pages	Número\nde páginas
+	Current\nDate	Fecha\nactual
+	Current\nTime	Hora\nactual
+	File\nPath	Ruta del\narchivo
+	File\nName	Nombre del\narchivo
+	Sheet\nName	Nombre de\nla hoja
+	Go to\nHeader	Ir al\nencabezado
+	Go to\nFooter	Ir al pie\nde página
+	Page Number	Número de página
+	Number of Pages	Número de páginas
+	Current Date	Fecha actual
+	File Path	Ruta del archivo
+	Sheet Name	Nombre de la hoja
+	Go to Header	Ir al encabezado
+	Different First Page	Primera página diferente
+	Different Odd & Even Pages	Páginas pares e impares diferentes
+	Go to Footer	Ir al pie de página
+	Back	Atrás
+	Blank workbook	Libro en blanco
+	No recent workbooks yet.	Aún no hay libros recientes.
+	More workbooks	Más libros
+	Not saved yet	Aún sin guardar
+	Sheets	Hojas
+	Protect Workbook	Proteger libro
+	Sheet structure is locked: sheets can't be added, moved, renamed or deleted.	La estructura de las hojas está bloqueada: no se pueden añadir, mover, cambiar de nombre ni eliminar hojas.
+	Lock the sheet structure so sheets can't be added, moved, renamed or deleted.	Bloquear la estructura de las hojas para que no se puedan añadir, mover, cambiar de nombre ni eliminar hojas.
+	No workbook is open.	No hay ningún libro abierto.
+	Save as type	Guardar como tipo
+	Excel Workbook (*.xlsx)	Libro de Excel (*.xlsx)
+	CSV UTF-8 (Comma delimited) (*.csv)	CSV UTF-8 (delimitado por comas) (*.csv)
+	Web Page (*.html)	Página web (*.html)
+	A CSV file, web page or PDF is a copy: the workbook keeps its own file.	Un archivo CSV, una página web o un PDF es una copia: el libro conserva su propio archivo.
+	Save the workbook under another name or in another folder.	Guardar el libro con otro nombre o en otra carpeta.
+	Print Active Sheets	Imprimir hojas activas
+	Print Entire Workbook	Imprimir todo el libro
+	Fit Sheet on One Page	Ajustar hoja en una página
+	Page Setup…	Configurar página…
+	Nothing to print.	No hay nada que imprimir.
+	Create PDF	Crear PDF
+	Save the sheet as a PDF document that keeps its page layout.	Guardar la hoja como documento PDF que conserva su diseño de página.
+	Change File Type	Cambiar el tipo de archivo
+	CSV (Comma delimited)	CSV (delimitado por comas)
+	Save the active sheet as comma-separated text.	Guardar la hoja activa como texto separado por comas.
+	Web Page (.html)	Página web (.html)
+	Save the workbook as a web page.	Guardar el libro como página web.
+Options	Save	Guardar
+	Show formula bar	Mostrar barra de fórmulas
+	Save .xlsx workbooks automatically after every change	Guardar los libros .xlsx automáticamente después de cada cambio
+	Workbook calculation	Cálculo del libro
+	Enable iterative calculation	Habilitar cálculo iterativo
+	Calculation settings are saved with the workbook.	La configuración de cálculo se guarda con el libro.
+	Left Margin	Margen izquierdo
+	Right Margin	Margen derecho
+	Top Margin	Margen superior
+	Bottom Margin	Margen inferior
+	Header Margin	Margen del encabezado
+	Footer Margin	Margen del pie de página
+	Just now	Ahora mismo
+	Yesterday	Ayer
+	{n} days ago	Hace {n} días
+	{n} weeks ago	Hace {n} semanas
+	{n} months ago	Hace {n} meses
+	{n} years ago	Hace {n} años
+	Enable AutoComplete for cell values	Habilitar Autocompletar para valores de celda
+	Linear Trend	Tendencia lineal
+	Growth Trend	Tendencia geométrica
+	Diagram	Diagrama
+	Decorative Text	Texto decorativo
+	Cut (⌘X)	Cortar (⌘X)
+	Copy (⌘C)	Copiar (⌘C)
+	Bold (⌘B)	Negrita (⌘B)
+	Italic (⌘I)	Cursiva (⌘I)
+	Underline (⌘U)	Subrayado (⌘U)
+Header Menu	Insert	Insertar
+	AutoSum (⌘⇧T)	Autosuma (⌘⇧T)
+	Equation	Ecuación
+	Insert New Equation...	Insertar nueva ecuación...
+	Button	Botón
+	Slider	Control deslizante
+	Spin Button	Control de número
+	Draw a button that runs a macro or a command	Dibujar un botón que ejecuta una macro o un comando
+	Draw a slider that sets a whole number in a linked cell	Dibujar un control deslizante que establece un número entero en una celda vinculada
+	Draw a spin button that steps a whole number in a linked cell	Dibujar un control de número que aumenta o disminuye un número entero en una celda vinculada
+	Edit Text	Editar texto
+	Assign Action…	Asignar acción…
+	Format Control…	Formato de control…
+	Trace Error	Rastrear error
+	Circular References	Referencias circulares
+	Python Mode	Modo Python
+	Name Box	Cuadro de nombres
+	Cell Editor	Editor de celdas
+	First slice angle	Ángulo del primer sector
+	Doughnut hole size	Tamaño del agujero del anillo
+	Cumulative %	% acumulado
+	Recently Used	Usadas recientemente
+	More Functions	Más funciones
+	Print What	Qué imprimir
+	Scale with Document	Ajustar escala con el documento
+	Align with Page Margins	Alinear con los márgenes de la página
+	Restore Down	Restaurar
+	More entries not shown	Hay más entradas que no se muestran
+	Print Selection	Imprimir selección
+	Maximum Iterations:	Iteraciones máximas:
+	Maximum Change:	Cambio máximo:
+	Maximum Iterations must be a whole number from 1 to 32767.	Iteraciones máximas debe ser un número entero de 1 a 32767.
+	Maximum Change must be a number of 0 or more.	Cambio máximo debe ser un número igual o mayor que 0.
+	Show password	Mostrar contraseña
+	Start a new workbook	Empezar un libro nuevo
+	Household Budget	Presupuesto familiar
+	Quarterly Sales Dashboard	Panel de ventas trimestrales
+	Gradebook	Libro de calificaciones
+	this workbook	este libro
+	This workbook	Este libro
+	Do you want to save the changes you made to {title}?	¿Quieres guardar los cambios que hiciste en {title}?
+	Save a copy as .{format}	Guardar una copia como .{format}
+	Select a chart first.	Selecciona primero un gráfico.
+	Text Box	Cuadro de texto
+	Select Data	Seleccionar datos
+	Row Height	Alto de fila
+	Column Width	Ancho de columna
+	Standard Width	Ancho estándar
+	Rename Sheet	Cambiar nombre de la hoja
+	Move or Copy	Mover o copiar
+	Protect Sheet	Proteger hoja
+	Protect Structure and Windows	Proteger estructura y ventanas
+	Unprotect Workbook	Desproteger libro
+	Unprotect Sheet	Desproteger hoja
+	Unhide	Mostrar
+	New Comment	Nuevo comentario
+	Insert Hyperlink	Insertar hipervínculo
+	Create Sparklines	Crear minigráficos
+	Page Setup	Configurar página
+	Convert Text to Columns	Convertir texto en columnas
+	Remove Duplicates	Quitar duplicados
+	Goal Seek	Buscar objetivo
+	Create Forecast Worksheet	Crear hoja de previsión
+	Solver Parameters	Parámetros del solucionador
+	Solver Results	Resultados del solucionador
+	Edit Name	Editar nombre
+	New Name	Nombre nuevo
+	Format Cells	Formato de celdas
+	Go To	Ir a
+	Insert Calculated Field	Insertar campo calculado
+	Go To Special	Ir a especial
+	Name Manager	Administrador de nombres
+	Conditional Formatting Rules Manager	Administrador de reglas de formato condicional
+	Search Commands	Buscar comandos
+	Agent Control	Control de agentes
+	About GridCraft	Acerca de GridCraft
+	Insert Chart	Insertar gráfico
+	Select Data Source	Seleccionar origen de datos
+	Action Journal	Diario de acciones
+	Workbook Statistics	Estadísticas del libro
+	Chart Title	Título del gráfico
+	Place Picture in Cell	Colocar imagen en la celda
+	Place Picture over Cells	Colocar imagen sobre las celdas
+	Pick From List	Elegir de la lista
+	Save Changes?	¿Guardar los cambios?
+	Shift cells right	Desplazar las celdas hacia la derecha
+	Shift cells down	Desplazar las celdas hacia abajo
+	Shift cells left	Desplazar las celdas hacia la izquierda
+	Shift cells up	Desplazar las celdas hacia arriba
+	Entire row	Toda la fila
+	Entire column	Toda la columna
+	Row height (pixels):	Alto de fila (píxeles):
+	Column width (characters):	Ancho de columna (caracteres):
+	Standard column width (pixels):	Ancho de columna estándar (píxeles):
+	Before sheet (position, 0 = first):	Antes de la hoja (posición, 0 = primera):
+	Create a copy	Crear una copia
+	Sheets: {sheets}	Hojas: {sheets}
+	Password (optional):	Contraseña (opcional):
+	Password:	Contraseña:
+	Allow all users of this sheet to:	Permitir a todos los usuarios de esta hoja:
+	Format cells	Dar formato a celdas
+	Format columns	Dar formato a columnas
+	Format rows	Dar formato a filas
+	Insert rows	Insertar filas
+	Delete rows	Eliminar filas
+	Use AutoFilter	Usar Autofiltro
+	 (password, unlocked)	 (contraseña, desbloqueado)
+	 (password)	 (contraseña)
+	No ranges yet.	Aún no hay rangos.
+	Ranges that stay editable when the sheet is protected:	Rangos que siguen siendo editables cuando la hoja está protegida:
+	Action	Acción
+	Unlock with password	Desbloquear con contraseña
+	Title:	Título:
+	Refers to cells:	Hace referencia a las celdas:
+	Range password:	Contraseña del rango:
+	New title (Modify):	Nuevo título (Modificar):
+	Remove the password (Modify)	Quitar la contraseña (Modificar)
+	'{file}' is protected.	'{file}' está protegido.
+	Unhide sheet:	Mostrar hoja:
+	Hidden: {sheets}	Ocultas: {sheets}
+	Formulas (F)	Fórmulas (F)
+	Values (V)	Valores (V)
+	Formats (T)	Formatos (T)
+	Comments and notes (C)	Comentarios y notas (C)
+	Validation	Validación
+	All except borders	Todo excepto bordes
+	Column widths	Anchos de columna
+	Formulas and number formats	Fórmulas y formatos de número
+	Values and number formats	Valores y formatos de número
+	Operation	Operación
+Paste Special	Add	Sumar
+	Skip blanks	Saltar blancos
+	Transpose (E)	Transponer (E)
+	Series in	Series en
+	Growth	Geométrica
+	Date unit	Unidad de tiempo
+	Day	Día
+	Weekday	Día laborable
+	Month	Mes
+	Year	Año
+	Step value:	Incremento:
+	Stop value:	Límite:
+	Start a conversation:	Iniciar una conversación:
+	Note:	Nota:
+	Display:	Texto que se muestra:
+	Link to (web address, e-mail or Sheet!A1):	Vincular a (dirección web, correo electrónico u Hoja!A1):
+	ScreenTip:	Información en pantalla:
+	Data Range:	Rango de datos:
+	Location Range:	Rango de ubicación:
+	Markers	Marcadores
+	Footer:	Pie de página:
+	Left margin (in):	Margen izquierdo (pulg.):
+	Right margin (in):	Margen derecho (pulg.):
+	Top margin (in):	Margen superior (pulg.):
+	Bottom margin (in):	Margen inferior (pulg.):
+	Header (in):	Encabezado (pulg.):
+	Footer (in):	Pie de página (pulg.):
+	Page order	Orden de las páginas
+	Down, then over	Hacia abajo y luego hacia la derecha
+	Over, then down	Hacia la derecha y luego hacia abajo
+	Semicolon	Punto y coma
+	Comma	Coma
+Text to Columns	Comma	Coma
+	Space	Espacio
+	Other:	Otro:
+	Treat consecutive delimiters as one	Considerar los delimitadores consecutivos como uno solo
+	My data has headers	Mis datos tienen encabezados
+	Columns (blank = all, e.g. A,C):	Columnas (en blanco = todas, p. ej. A,C):
+	Timeline range (blank: first column of the selection):	Rango de la escala de tiempo (en blanco: primera columna de la selección):
+	Values range (blank: second column of the selection):	Rango de valores (en blanco: segunda columna de la selección):
+	Confidence interval	Intervalo de confianza
+	Confidence level (%):	Nivel de confianza (%):
+	Seasonality (auto, 0 for none, or a season length):	Estacionalidad (automática, 0 para ninguna o una duración de temporada):
+	Fill missing points using	Rellenar los puntos que faltan con
+	Zeros	Ceros
+	Aggregate duplicates using	Agregar duplicados con
+	Count	Contar
+	CountA	ContarA
+	Max	Máx.
+	Min	Mín.
+	Sum	Suma
+	Product	Producto
+	Include forecast statistics	Incluir estadísticas de previsión
+	Chart	Gráfico
+	Line chart	Gráfico de líneas
+	Column chart	Gráfico de columnas
+	At each change in (column letter):	Para cada cambio en (letra de columna):
+	Use function	Usar función
+	Add subtotal to (columns, e.g. C,D):	Añadir subtotal a (columnas, p. ej. C,D):
+	Custom (%):	Personalizado (%):
+	Scope (Workbook or sheet name):	Ámbito (libro o nombre de hoja):
+	Comment:	Comentario:
+	Refers to:	Hace referencia a:
+	Allow	Permitir
+	Any value	Cualquier valor
+	Whole number	Número entero
+	Text length	Longitud del texto
+	between	entre
+	not between	no está entre
+	equal to	igual a
+	not equal to	no igual a
+	greater than	mayor que
+	less than	menor que
+	greater than or equal to	mayor o igual que
+	less than or equal to	menor o igual que
+	Minimum / Source / Formula:	Mínimo / Origen / Fórmula:
+	Maximum:	Máximo:
+	Ignore blank	Omitir blancos
+	In-cell dropdown	Celda con lista desplegable
+	Input message:	Mensaje de entrada:
+	Error style	Estilo de error
+	Information	Información
+	Error message:	Mensaje de error:
+	Format cells that are (value):	Dar formato a las celdas que son (valor):
+	and:	y:
+	Format cells that contain the text:	Dar formato a las celdas que contienen el texto:
+	Format cells that contain a date occurring:	Dar formato a las celdas que contienen una fecha:
+	Today	Hoy
+	Tomorrow	Mañana
+	In the last 7 days	En los últimos 7 días
+	Last week	La semana pasada
+	This week	Esta semana
+	Next week	La próxima semana
+	Last month	El mes pasado
+	This month	Este mes
+	Next month	El próximo mes
+	Format values where this formula is true:	Dar formato a los valores donde esta fórmula sea verdadera:
+	with	con
+	Light Red Fill with Dark Red Text	Relleno rojo claro con texto rojo oscuro
+	Yellow Fill with Dark Yellow Text	Relleno amarillo con texto amarillo oscuro
+	Green Fill with Dark Green Text	Relleno verde con texto verde oscuro
+	Light Red Fill	Relleno rojo claro
+	Red Text	Texto rojo
+	Red Border	Borde rojo
+	Formula:	Fórmula:
+	Blanks	Celdas en blanco
+	Errors	Errores
+	Numbers	Números
+	Current region	Región actual
+	Last cell	Última celda
+	Visible cells only	Solo celdas visibles
+	Conditional formats	Formatos condicionales
+	Data validation	Validación de datos
+	Horizontal axis title:	Título del eje horizontal:
+	Vertical axis title:	Título del eje vertical:
+	No picture selected	No hay ninguna imagen seleccionada
+	Picture file path (PNG or JPEG):	Ruta del archivo de imagen (PNG o JPEG):
+	Description (optional):	Descripción (opcional):
+	Fits inside the selected cell and moves with its content.	Se ajusta dentro de la celda seleccionada y se mueve con su contenido.
+	Choose a PNG or JPEG no larger than 16 MB.	Elige un PNG o JPEG de 16 MB como máximo.
+	This workbook has no scripts or macros.	Este libro no tiene scripts ni macros.
+	(unnamed)	(sin nombre)
+	— VBA project (preserved, not run)	— Proyecto VBA (se conserva, no se ejecuta)
+	— 1 step	— 1 paso
+	— {steps} steps	— {steps} pasos
+Format Cells	Fill	Relleno
+	Protection	Protección
+	Sample	Muestra
+	Type (custom format code):	Tipo (código de formato personalizado):
+	Center Across Selection	Centrar en la selección
+	Distributed	Distribuido
+	Indent	Sangría
+	Orientation (degrees)	Orientación (grados)
+	Wrap text	Ajustar texto
+	Shrink to fit	Reducir hasta ajustar
+	Single	Simple
+	Double	Doble
+	Single Accounting	Simple de contabilidad
+	Double Accounting	Doble de contabilidad
+	none	ninguno
+	thin	fino
+	medium	medio
+	thick	grueso
+	dashed	discontinuo
+	dotted	punteado
+	double	doble
+	Background Color:	Color de fondo:
+	Search:	Buscar:
+	e.g. lookup, average, date	p. ej. buscar, promedio, fecha
+	Date & Time	Fecha y hora
+	Lookup & Reference	Búsqueda y referencia
+	Math & Trig	Matemáticas y trigonometría
+	Statistical	Estadísticas
+	Engineering	Ingeniería
+	Database	Base de datos
+	Cube	Cubo
+	Add-in and Automation	Complementos y automatización
+	Find what:	Buscar:
+	Replace with:	Reemplazar con:
+	Match case	Coincidir mayúsculas y minúsculas
+	Match entire cell contents	Coincidir con el contenido de toda la celda
+	Within workbook	Dentro del libro
+	Replace All	Reemplazar todo
+	Find All	Buscar todo
+	All done. We made {count} replacements.	Listo. Se hicieron {count} reemplazos.
+	{count} cell(s) found	{count} celda(s) encontrada(s)
+	Reference:	Referencia:
+	Special…	Especial…
+	My list has headers	Mi lista tiene encabezados
+	Distinct Count	Recuento distinto
+	Summarize by Distinct Count	Resumir por recuento distinto
+	A calculated field can't use Distinct Count.	Un campo calculado no puede usar el recuento distinto.
+	This workbook has a PivotTable with a Distinct Count value field. In the .xlsx file it is stored as a plain Count plus a marker that only GridCraft reads, so Excel's Refresh turns it into a plain count.	Este libro tiene una tabla dinámica con un campo de valor de recuento distinto. En el archivo .xlsx se guarda como un recuento normal más una marca que solo lee GridCraft, así que la función Actualizar de Excel lo convierte en un recuento normal.
+	Then by	Luego por
+	Cell Values	Valores de celda
+	Cell Color	Color de celda
+	A to Z	A a Z
+	Z to A	Z a A
+	+ Add Level	+ Añadir nivel
+	Refers To	Hace referencia a
+	Scope	Ámbito
+	Workbook	Libro
+	No names defined	No hay nombres definidos
+	All Charts	Todos los gráficos
+	Stacked Column	Columna apilada
+	100% Stacked Column	Columna 100% apilada
+	Clustered Bar	Barra agrupada
+	Stacked Bar	Barra apilada
+	100% Stacked Bar	Barra 100% apilada
+	Line with Markers	Línea con marcadores
+	Stacked Line	Línea apilada
+	Doughnut	Anillo
+	Stacked Area	Área apilada
+	100% Stacked Area	Área 100% apilada
+	Scatter with Lines	Dispersión con líneas
+	Radar	Radial
+	Waterfall	Cascada
+	Funnel	Embudo
+	Combo	Combinado
+	Chart data range:	Rango de datos del gráfico:
+	Legend Entries (Series)	Entradas de leyenda (series)
+	Series{n}	Serie{n}
+	Keep	Conservar
+	Horizontal (Category) Axis Labels:	Etiquetas del eje horizontal (categoría):
+	There are no conditional formatting rules on this sheet.	No hay reglas de formato condicional en esta hoja.
+	applies to	se aplica a
+	Type a command, e.g. freeze, chart, bold…	Escribe un comando, p. ej. inmovilizar, gráfico, negrita…
+	Set cell:	Definir la celda:
+	To value:	Con el valor:
+	By changing cell:	Cambiando la celda:
+	Goal Seeking found a solution: {value}	Buscar objetivo encontró una solución: {value}
+	Analysis Tools	Herramientas de análisis
+	Anova: Single Factor	Análisis de varianza de un factor
+	Correlation	Correlación
+	Covariance	Covarianza
+	Descriptive Statistics	Estadística descriptiva
+	Exponential Smoothing	Suavizado exponencial
+	F-Test Two-Sample for Variances	Prueba F para varianzas de dos muestras
+	Moving Average	Media móvil
+	Rank and Percentile	Jerarquía y percentil
+	Regression	Regresión
+	t-Test: Paired Two Sample for Means	Prueba t para medias de dos muestras emparejadas
+	t-Test: Two-Sample Assuming Equal Variances	Prueba t para dos muestras suponiendo varianzas iguales
+	t-Test: Two-Sample Assuming Unequal Variances	Prueba t para dos muestras suponiendo varianzas desiguales
+	Output options	Opciones de salida
+	Output Range:	Rango de salida:
+	New Worksheet Ply:	En una hoja nueva:
+	Grouped By:	Agrupado por:
+	Labels in first row	Rótulos en la primera fila
+	Input Range:	Rango de entrada:
+	Variable 1 Range:	Rango de la variable 1:
+	Variable 2 Range:	Rango de la variable 2:
+	Summary statistics	Resumen de estadísticas
+	Confidence Level for Mean (%), blank for none:	Nivel de confianza para la media (%), en blanco para ninguno:
+	Kth Largest (blank for none):	K-ésimo mayor (en blanco para ninguno):
+	Kth Smallest (blank for none):	K-ésimo menor (en blanco para ninguno):
+	Bin Range (blank for automatic bins):	Rango de clases (en blanco para clases automáticas):
+	Pareto (sorted histogram)	Pareto (histograma ordenado)
+	Cumulative Percentage	Porcentaje acumulado
+	Alpha:	Alfa:
+	Input Y Range:	Rango Y de entrada:
+	Input X Range:	Rango X de entrada:
+	Constant is Zero	Constante igual a cero
+	Confidence Level (%):	Nivel de confianza (%):
+	Residuals	Residuos
+	Standardized Residuals	Residuos estándares
+	Normal Probability	Probabilidad normal
+	Interval:	Intervalo:
+	Standard Errors	Errores típicos
+	Damping factor:	Factor de amortiguación:
+	Hypothesized Mean Difference:	Diferencia hipotética entre las medias:
+	Set Objective:	Establecer objetivo:
+	To:	Para:
+	Value Of:	Valor de:
+	By Changing Variable Cells:	Cambiando las celdas de variables:
+	Subject to the Constraints:	Sujeto a las restricciones:
+	Make Unconstrained Variables Non-Negative	Convertir variables sin restricciones en no negativas
+	Select a Solving Method:	Seleccionar un método de resolución:
+	GRG Nonlinear	GRG no lineal
+	Solve	Resolver
+	Keep Solver Solution	Conservar la solución del solucionador
+	Restore Original Values	Restaurar valores originales
+	The spelling check is complete for the entire sheet.	La revisión ortográfica de toda la hoja ha terminado.
+	Not in Dictionary ({cell}):	No está en el diccionario ({cell}):
+	Suggestions:	Sugerencias:
+	(No suggestions)	(Sin sugerencias)
+	Ignore Once	Omitir una vez
+	$ English (United States)	$ Inglés (Estados Unidos)
+	Add Chart Element	Añadir elemento de gráfico
+	Bottom Align	Alinear abajo
+	Calculate Now (F9)	Calcular ahora (F9)
+	Calculate Sheet (⇧F9)	Calcular hoja (⇧F9)
+	Calculation Options	Opciones de cálculo
+	Cell Styles	Estilos de celda
+	Change Chart Type	Cambiar tipo de gráfico
+	Check Accessibility	Comprobar accesibilidad
+	Clear Filter	Borrar filtro
+	Column or Bar	Columna o barra
+	Comments pane	Panel de comentarios
+	Convert the last ink stroke to a shape	Convertir el último trazo de tinta en una forma
+	Convert to Range	Convertir en rango
+	Custom Sort	Orden personalizado
+	Define Name…	Definir nombre…
+	Delete Comment	Eliminar comentario
+	Delete Sheet	Eliminar hoja
+	Delete chart	Eliminar gráfico
+	Edit chart title	Editar título del gráfico
+	Erase ink strokes	Borrar trazos de tinta
+	Every command run in this session (replayable)	Todos los comandos ejecutados en esta sesión (se pueden repetir)
+	Expand formula bar	Expandir barra de fórmulas
+	Filter (⌘⇧F)	Filtro (⌘⇧F)
+	Filter by Selected Cell's Value	Filtrar por el valor de la celda seleccionada
+	Find & Select	Buscar y seleccionar
+	Flash Fill (⌘E)	Relleno rápido (⌘E)
+	Forecast Sheet	Hoja de previsión
+	Forecast end (date or number; blank: a third of the history):	Fin de la previsión (fecha o número; en blanco: un tercio del historial):
+	Format Chart pane	Panel de formato de gráfico
+	Format as Table	Dar formato como tabla
+	Hide Sheet	Ocultar hoja
+	Hierarchy & more	Jerarquía y más
+	Highlighter	Marcador de resaltado
+	How agents drive GridCraft (MCP / control channel)	Cómo controlan los agentes GridCraft (MCP / canal de control)
+	Import a text or CSV file	Importar un archivo de texto o CSV
+	Insert Function	Insertar función
+	Insert Function (⇧F3)	Insertar función (⇧F3)
+	Insert Link (⌘K)	Insertar vínculo (⌘K)
+	Insert Sheet	Insertar hoja
+	Insert Slicer	Insertar segmentación
+	Insert a picture	Insertar una imagen
+	Insert a slicer to filter a table	Insertar una segmentación para filtrar una tabla
+	Insert an icon	Insertar un icono
+	Insert…	Insertar…
+	Line or Area	Línea o área
+	Link…	Vínculo…
+	Macros and scripts in this workbook (Alt+F8)	Macros y scripts de este libro (Alt+F8)
+	Middle Align	Alinear en el medio
+	More commands	Más comandos
+	Move or Copy Sheet…	Mover o copiar hoja…
+	New sheet (⇧F11)	Hoja nueva (⇧F11)
+	Next sheet	Hoja siguiente
+	Page Breaks	Saltos de página
+	Paper Size	Tamaño del papel
+	Paste (⌘V)	Pegar (⌘V)
+	Pick From Drop-down List…	Elegir de la lista desplegable…
+	Pie or Doughnut	Circular o anillo
+	Previous sheet	Hoja anterior
+	Print Area	Área de impresión
+	Print Titles	Imprimir títulos
+	Protect Workbook structure	Proteger la estructura del libro
+	Redo (⌘Y)	Rehacer (⌘Y)
+	Save (⌘S)	Guardar (⌘S)
+	Scatter or Bubble	Dispersión o burbujas
+	Search and run any command	Buscar y ejecutar cualquier comando
+	Search commands (⌘⇧Space)	Buscar comandos (⌘⇧Espacio)
+	Select and move ink and shapes	Seleccionar y mover tinta y formas
+	Share: export or save a copy	Compartir: exportar o guardar una copia
+	Show Formulas (⌃`)	Mostrar fórmulas (⌃`)
+	Slicer	Segmentación
+	Sort & Filter	Ordenar y filtrar
+	Spelling (F7)	Ortografía (F7)
+	Statistic	Estadístico
+	Switch Row/Column	Cambiar entre filas y columnas
+	Table (⌘T)	Tabla (⌘T)
+	Table Styles	Estilos de tabla
+	Text to Columns	Texto en columnas
+	The output range already holds data. Replace it with the report?	El rango de salida ya contiene datos. ¿Reemplazarlos por el informe?
+	Top Align	Alinear arriba
+	Undo (⌘Z)	Deshacer (⌘Z)
+	Undo list	Lista de deshacer
+	Unhide Sheet…	Mostrar hoja…
+	Version, contributors and the AI models that helped	Versión, colaboradores y los modelos de IA que ayudaron
+	What-If Analysis	Análisis de hipótesis
+	Zoom to 100%	Zoom al 100%
+	Zoom to Selection	Zoom a la selección
+	£ English (United Kingdom)	£ Inglés (Reino Unido)
+	¥ Japanese	¥ Japonés
+Tab	Insert	Insertar
+	AutoSave	Autoguardado
+	Insert\nSlicer	Insertar\nsegmentación
+	Pen\nBlack	Lápiz\nnegro
+	Pen\nBlue	Lápiz\nazul
+	Pen\nRed	Lápiz\nrojo
+	Protect\nSheet	Proteger\nhoja
+	Watch\nWindow	Ventana\nInspección
+	Workbook\nStatistics	Estadísticas\ndel libro
+	PivotTable Fields	Campos de tabla dinámica
+	Choose fields to add to report:	Elige los campos que quieres añadir al informe:
+	Use a field's menu to move it between areas:	Usa el menú de un campo para moverlo entre áreas:
+	Filters	Filtros
+	Values	Valores
+	Move to Row Labels	Mover a etiquetas de fila
+	Move to Column Labels	Mover a etiquetas de columna
+	Move to Report Filter	Mover al filtro de informe
+	Move to Values	Mover a valores
+	Summarize by Sum	Resumir por suma
+	Summarize by Count	Resumir por recuento
+	Summarize by Average	Resumir por promedio
+	Summarize by Max	Resumir por máximo
+	Summarize by Min	Resumir por mínimo
+	Show as No Calculation	Mostrar sin cálculo
+	Show as % of Grand Total	Mostrar como % del total general
+	Show as Running Total	Mostrar como total acumulado
+	Show as Rank	Mostrar como clasificación
+	Group by Years	Agrupar por años
+	Group by Quarters	Agrupar por trimestres
+	Group by Months	Agrupar por meses
+	Remove Field	Quitar campo
+	Calculated Field…	Campo calculado…
+	Report Layout	Diseño de informe
+	Compact	Compacto
+	20% - Accent1	20% - Énfasis1
+	20% - Accent2	20% - Énfasis2
+	20% - Accent3	20% - Énfasis3
+	20% - Accent4	20% - Énfasis4
+	20% - Accent5	20% - Énfasis5
+	20% - Accent6	20% - Énfasis6
+	3 Arrows	3 flechas
+	3 Symbols	3 símbolos
+	3 Traffic Lights	3 semáforos
+	4 Ratings	4 clasificaciones
+	40% - Accent1	40% - Énfasis1
+	40% - Accent2	40% - Énfasis2
+	40% - Accent3	40% - Énfasis3
+	40% - Accent4	40% - Énfasis4
+	40% - Accent5	40% - Énfasis5
+	40% - Accent6	40% - Énfasis6
+	5 Arrows	5 flechas
+	5 Quarters	5 cuartos
+	60% - Accent1	60% - Énfasis1
+	60% - Accent2	60% - Énfasis2
+	60% - Accent3	60% - Énfasis3
+	60% - Accent4	60% - Énfasis4
+	60% - Accent5	60% - Énfasis5
+	60% - Accent6	60% - Énfasis6
+	A Date Occurring…	Una fecha…
+	Accent1	Énfasis1
+	Accent2	Énfasis2
+	Accent3	Énfasis3
+	Accent4	Énfasis4
+	Accent5	Énfasis5
+	Accent6	Énfasis6
+	Account	Cuenta
+	All Borders	Todos los bordes
+	All sheets	Todas las hojas
+	AutoSave: save after every change (workbooks saved to a file)	Autoguardado: guardar después de cada cambio (libros guardados en un archivo)
+	Bad	Incorrecto
+	Between…	Entre…
+	Blue - White - Red	Azul - Blanco - Rojo
+	Bottom Border	Borde inferior
+	Bottom Double Border	Borde doble inferior
+	Box & Whisker	Cajas y bigotes
+	Bubble	Burbujas
+	Calculation	Cálculo
+	Check Cell	Celda de comprobación
+	Comma [0]	Millares [0]
+	Convert to Number	Convertir en número
+	Currency [0]	Moneda [0]
+	Data and Model	Datos y modelo
+	Drag to fill cells. Drag from inside a cell to select a range.	Arrastra para rellenar celdas. Arrastra desde dentro de una celda para seleccionar un rango.
+	Duplicate Values…	Valores duplicados…
+	End date:	Fecha de finalización:
+	Equal To…	Igual a…
+	Error checking options	Opciones de comprobación de errores
+	Explanatory Text	Texto explicativo
+	Export as CSV…	Exportar como CSV…
+	Export as PDF…	Exportar como PDF…
+	Export as Web Page (.html)…	Exportar como página web (.html)…
+	Finding printers…	Buscando impresoras…
+	Fit selection	Ajustar a la selección
+	Forecast start (a date or number in the history; blank: after the last point):	Inicio de la previsión (una fecha o un número del historial; en blanco: después del último punto):
+	Format Chart Area…	Formato del área del gráfico…
+	Good, Bad and Neutral	Bueno, malo y neutral
+	Green - White - Red	Verde - Blanco - Rojo
+	Green - Yellow - Red	Verde - Amarillo - Rojo
+	Header (&L left, &C center, &R right; &P page, &N pages, &D date, &A sheet):	Encabezado (&L izquierda, &C centro, &R derecha; &P página, &N páginas, &D fecha, &A hoja):
+	Heading 1	Título 1
+	Heading 2	Título 2
+	Heading 3	Título 3
+	Heading 4	Título 4
+	Hex	Hexadecimal
+	Highlight Cells Rules	Reglas para resaltar celdas
+	Input	Entrada
+	Insert Link	Insertar vínculo
+	Inside Borders	Bordes interiores
+	Left Border	Borde izquierdo
+	Less Than…	Menor que…
+	Licence	Licencia
+	Linked Cell	Celda vinculada
+	Manage Rules…	Administrar reglas…
+	More Borders…	Más bordes…
+	More Colors…	Más colores…
+	More Functions…	Más funciones…
+	Move or Copy…	Mover o copiar…
+	New Rule…	Nueva regla…
+	New Workbook	Libro nuevo
+	No Border	Sin borde
+	No Fill	Sin relleno
+	No printers found. Configure a system printer or export a PDF.	No se encontraron impresoras. Configura una impresora del sistema o exporta un PDF.
+	Note	Nota
+	Number Format	Formato de número
+	Number Stored as Text	Número almacenado como texto
+	One-sided	A una cara
+Options	Editing	Edición
+	Outside Borders	Bordes exteriores
+	Page Break Preview	Vista previa de salto de página
+	Paste formulas that refer to the copied cells	Pegar fórmulas que hacen referencia a las celdas copiadas
+	Place in Cell	Colocar en la celda
+	Place over Cells	Colocar sobre las celdas
+	Platform	Plataforma
+	Print failed: the printing worker stopped.	Error al imprimir: el proceso de impresión se detuvo.
+	Print failed: {error}	Error al imprimir: {error}
+	Print job submitted.	Trabajo de impresión enviado.
+	Print job submitted: {receipt}	Trabajo de impresión enviado: {receipt}
+	Printer default	Predeterminado de la impresora
+	Printer discovery failed.	No se pudieron buscar impresoras.
+	Product Information	Información del producto
+	Protect workbook for: Structure (sheets can't be added, moved, renamed, hidden or deleted).	Proteger el libro para: estructura (no se pueden añadir, mover, cambiar de nombre, ocultar ni eliminar hojas).
+	Red - Yellow - Green	Rojo - Amarillo - Verde
+	Refresh printers	Actualizar impresoras
+	Right Border	Borde derecho
+	Save a Copy as Excel Workbook (.xlsx)…	Guardar una copia como libro de Excel (.xlsx)…
+	Search commands	Buscar comandos
+	Select All Sheets	Seleccionar todas las hojas
+	Select Data…	Seleccionar datos…
+	Select a printer	Seleccionar una impresora
+	Sort Ascending	Orden ascendente
+	Sort Descending	Orden descendente
+	Source:	Origen:
+	Standard Colors	Colores estándar
+	Stock	Cotizaciones
+	Submitting print job…	Enviando trabajo de impresión…
+	Sunburst	Proyección solar
+	Tab Color	Color de pestaña
+	Text that Contains…	Texto que contiene…
+	Theme Colors	Colores del tema
+	Themed Cell Styles	Estilos de celda temáticos
+	Thick Bottom Border	Borde inferior grueso
+	Thick Outside Borders	Bordes exteriores gruesos
+	Titles and Headings	Títulos y encabezados
+	Top Border	Borde superior
+	Top and Bottom Border	Borde superior e inferior
+	Top and Double Bottom Border	Borde superior y doble inferior
+	Top and Thick Bottom Border	Borde superior e inferior grueso
+	Top/Bottom Rules	Reglas superiores e inferiores
+	Treemap	Rectángulos
+	Two-sided printing	Impresión a doble cara
+	Two-sided: long edge	Doble cara: borde largo
+	Two-sided: short edge	Doble cara: borde corto
+	Type to filter…	Escribe para filtrar…
+	Unhide…	Mostrar…
+	Unprotect Sheet…	Desproteger hoja…
+	Warning Text	Texto de advertencia
+	White - Green	Blanco - Verde
+	White - Red	Blanco - Rojo
+	Record Macro	Grabar macro
+	Stop Recording	Detener grabación
+	Use Relative References	Usar referencias relativas
+	Run\nMacro	Ejecutar\nmacro
+	Recording	Grabando
+	New Macro	Nueva macro
+	Collapse dialog	Contraer cuadro de diálogo
+	Expand dialog	Expandir cuadro de diálogo
+	Add Level	Añadir nivel
+	Delete Level	Eliminar nivel
+	Copy Level	Copiar nivel
+	Order	Criterio de ordenación
+	Sort On	Ordenar según
+Sort	Column	Columna
+	Column {letters}	Columna {letters}
+	Smallest to Largest	De menor a mayor
+	Largest to Smallest	De mayor a menor
+	Close the Sort dialog before switching or changing worksheets.	Cierra el cuadro de diálogo Ordenar antes de cambiar de hoja o modificarla.
+	Return to the original worksheet to sort, or cancel.	Vuelve a la hoja original para ordenar, o cancela.
+	Numerical Count	Recuento numérico
+	Circular References: {cell}	Referencias circulares: {cell}
+	Width: {chars} ({pixels} pixels)	Ancho: {chars} ({pixels} píxeles)
+	Height: {points} ({pixels} pixels)	Alto: {points} ({pixels} píxeles)
+	Picture in cell	Imagen en la celda
+	Picture: {alt}	Imagen: {alt}
+	Format Control: {name}	Formato de control: {name}
+	Error at character {position}: {message}	Error en el carácter {position}: {message}
+	Macro definitions are not supported in equations.	Las definiciones de macros no se admiten en las ecuaciones.
+	A % can't be combined with a link in an equation.	Un % no se puede combinar con un vínculo en una ecuación.
+	Equations can nest at most 32 levels deep.	Las ecuaciones pueden anidarse como máximo 32 niveles.
+	An equation can be at most 4096 bytes long.	Una ecuación puede ocupar como máximo 4096 bytes.
+	An equation can have at most 2500 matrix cells (rows times the widest row).	Una ecuación puede tener como máximo 2500 celdas de matriz (filas por la fila más ancha).
+	This equation is too large to draw.	Esta ecuación es demasiado grande para dibujarla.
+	This equation could not be laid out.	No se pudo componer esta ecuación.
+	Saved macro “{name}” ({steps} step)	Se guardó la macro «{name}» ({steps} paso)
+	Saved macro “{name}” ({steps} steps)	Se guardó la macro «{name}» ({steps} pasos)
+	without {key}: another macro took it while recording	sin {key}: otra macro la tomó durante la grabación
+	Recording stopped	Grabación detenida
+	Macro “{name}” stopped: {message}	La macro «{name}» se detuvo: {message}
+	Ran macro “{name}” ({steps} step)	Se ejecutó la macro «{name}» ({steps} paso)
+	Ran macro “{name}” ({steps} steps)	Se ejecutó la macro «{name}» ({steps} pasos)
+	Double superscript	Superíndice doble
+	Double subscript	Subíndice doble
+	Extra }	} sobrante
+	Unexpected end of input in a macro argument	Fin de la entrada inesperado en un argumento de macro
+	Expected \\right after \\left	Se esperaba \\right después de \\left
+	\\middle must be within \\left and \\right	\\middle debe estar entre \\left y \\right
+	Invalid environment name	Nombre de entorno no válido
+	Expected \\end after environment body	Se esperaba \\end después del cuerpo del entorno
+	Expected URL	Se esperaba una URL
+	\\tag requires an argument	\\tag necesita un argumento
+	only one infix operator per group	solo se permite un operador infijo por grupo
+	Expected color token	Se esperaba un token de color
+	Expected size for \\raisebox	Se esperaba un tamaño para \\raisebox
+	Expected size for \\rule width	Se esperaba un tamaño para el ancho de \\rule
+	Expected size for \\rule height	Se esperaba un tamaño para el alto de \\rule
+	Cannot use both \\tag and \\nonumber in the same row	No se pueden usar \\tag y \\nonumber en la misma fila
+	Multiple \\tag in a row	Varios \\tag en una fila
+	\\tag must appear at the end of the row after the equation body	\\tag debe aparecer al final de la fila, después del cuerpo de la ecuación
+	Multiple \\nonumber in a row	Varios \\nonumber en una fila
+	\\nonumber must appear at the end of the row	\\nonumber debe aparecer al final de la fila
+	Too many tab characters: &	Demasiados caracteres de tabulación: &
+	Invalid column alignment for array	Alineación de columna no válida para array
+	Expected column alignment character	Se esperaba un carácter de alineación de columna
+	Expected l or c or r	Se esperaba l, c o r
+	Expected ]	Se esperaba ]
+	Unexpected end of CD row after @	Fin de la fila de CD inesperado después de @
+	Invalid column alignment for subarray	Alineación de columna no válida para subarray
+	{subarray} can contain only one column	{subarray} solo puede contener una columna
+	prooftree has a \\LeftLabel or \\RightLabel without a following inference command	prooftree tiene un \\LeftLabel o \\RightLabel sin un comando de inferencia a continuación
+	Recursion limit exceeded	Se superó el límite de recursión
+	Too many expansions: infinite loop or need to increase maxExpand setting	Demasiadas expansiones: bucle infinito o hay que aumentar el ajuste maxExpand
+	Expected raw style for \\htmlStyle	Se esperaba un estilo sin procesar para \\htmlStyle
+	\\verb assertion failed	Falló la aserción de \\verb
+	Undefined control sequence: {name}	Secuencia de control no definida: {name}
+	Expected '{expected}', got '{got}'	Se esperaba '{expected}' y se obtuvo '{got}'
+	Expected group after '{symbol}'	Se esperaba un grupo después de '{symbol}'
+	Expected delimiter as argument to '{function}'	Se esperaba un delimitador como argumento de '{function}'
+	Expected group as argument to '{function}'	Se esperaba un grupo como argumento de '{function}'
+	Got function '{function}' with no arguments as superscript	Se obtuvo la función '{function}' sin argumentos como superíndice
+	Got function '{function}' with no arguments as subscript	Se obtuvo la función '{function}' sin argumentos como subíndice
+	Got function '{function}' with no arguments as argument to '{parent}'	Se obtuvo la función '{function}' sin argumentos como argumento de '{parent}'
+	Got function '{function}' with no arguments as \\tag	Se obtuvo la función '{function}' sin argumentos como \\tag
+	Can't use function '{function}' in text mode	No se puede usar la función '{function}' en modo texto
+	Can't use function '{function}' in math mode	No se puede usar la función '{function}' en modo matemático
+	Invalid color: '{color}'	Color no válido: '{color}'
+	Invalid size: '{size}'	Tamaño no válido: '{size}'
+	Invalid unit: '{unit}'	Unidad no válida: '{unit}'
+	Invalid delimiter '{delimiter}' after '{function}'	Delimitador '{delimiter}' no válido después de '{function}'
+	Invalid delimiter type '{type}' after '{function}'	Tipo de delimitador '{type}' no válido después de '{function}'
+	Invalid delimiter type '{type}'	Tipo de delimitador '{type}' no válido
+	No such environment: {name}	No existe el entorno: {name}
+	Expected argument to \\begin{{name}}	Se esperaba un argumento para \\begin{{name}}
+	Mismatch: \\begin{{begin}} matched by \\end{{end}}	No coinciden: \\begin{{begin}} se cerró con \\end{{end}}
+	{command} valid only within array environment	{command} solo es válido dentro del entorno array
+	Mismatched {command}	{command} sin pareja
+	Expected & or \\\\ or \\cr or \\end, got '{got}'	Se esperaba & o \\\\ o \\cr o \\end y se obtuvo '{got}'
+	Unknown column alignment: {alignment}	Alineación de columna desconocida: {alignment}
+	Too many math in a row: expected {expected}, but got {got}	Demasiadas expresiones matemáticas en una fila: se esperaban {expected}, pero hay {got}
+	Unknown CD directive: @{directive}	Directiva de CD desconocida: @{directive}
+	Expected argument for {command}	Se esperaba un argumento para {command}
+	{command} needs {count} premise(s), but only {available} available	{command} necesita {count} premisa(s), pero solo hay {available} disponible(s)
+	{command} valid only as a supported bussproofs command within prooftree	{command} solo es válido como comando bussproofs admitido dentro de prooftree
+	prooftree ended with {count} proof stack item(s), expected 1	prooftree terminó con {count} elemento(s) en la pila de pruebas; se esperaba 1
+	\\@char has non-numeric argument {argument}	\\@char tiene un argumento no numérico {argument}
+	\\@char with invalid code point {code}	\\@char con un punto de código no válido {code}
+	Invalid environment name character: {character}	Carácter no válido en el nombre del entorno: {character}
+	Copy Cells	Copiar celdas
+	Fill Series	Rellenar serie
+	Fill Formatting Only	Rellenar solo formato
+	Fill Without Formatting	Rellenar sin formato
+	Fill Days	Rellenar días
+	Fill Weekdays	Rellenar días laborables
+	Fill Months	Rellenar meses
+	Fill Years	Rellenar años
+	Auto Fill Options	Opciones de autorrelleno
+	New Formatting Rule	Nueva regla de formato
+	Edit Formatting Rule	Editar regla de formato
+	Select a Rule Type	Seleccionar un tipo de regla
+	Edit the Rule Description	Editar la descripción de la regla
+	Format all cells based on their values	Aplicar formato a todas las celdas según sus valores
+	Format only cells that contain	Aplicar formato solo a las celdas que contengan
+	Format only top or bottom ranked values	Aplicar formato solo a los valores con clasificación superior o inferior
+	Format only values that are above or below average	Aplicar formato solo a los valores por encima o por debajo del promedio
+	Format only unique or duplicate values	Aplicar formato solo a los valores únicos o duplicados
+	Use a formula to determine which cells to format	Usar una fórmula para determinar a qué celdas aplicar formato
+	This rule type isn't available yet.	Este tipo de regla aún no está disponible.
+	Format Style:	Estilo de formato:
+	2-Color Scale	Escala de 2 colores
+	3-Color Scale	Escala de 3 colores
+	Lowest value	Valor más bajo
+	Highest value	Valor más alto
+	Percentile	Percentil
+	Formula	Fórmula
+	More Rules…	Más reglas…
+	100% Stacked Line	Línea 100% apilada
+	100% Stacked Line with Markers	Línea 100% apilada con marcadores
+	Highlight the active cell's row	Resaltar la fila de la celda activa
+	Display options for this workbook	Opciones de visualización para este libro
+	Show horizontal scroll bar	Mostrar barra de desplazamiento horizontal
+	Show vertical scroll bar	Mostrar barra de desplazamiento vertical
+	Show sheet tabs	Mostrar pestañas de hojas
+	Edit Hyperlink…	Editar hipervínculo…
+	Edit Hyperlink	Editar hipervínculo
+	Open Hyperlink	Abrir hipervínculo
+	Remove Hyperlink	Quitar hipervínculo
+	Resize formula bar	Cambiar el tamaño de la barra de fórmulas
+	Extend Selection	Ampliar selección
+	Add or Remove Selection	Añadir o quitar de la selección
+	There's a problem with this formula: “{formula}”. At character {position}, use “{separator}” between function arguments.	Hay un problema con esta fórmula: «{formula}». En el carácter {position}, usa «{separator}» entre los argumentos de la función.
+	There's a problem with this formula: “{formula}”. Check the formula near character {position}.	Hay un problema con esta fórmula: «{formula}». Revisa la fórmula cerca del carácter {position}.
+	A clean-room, open-source, Rust-native spreadsheet. Part of ArtCraft.	Una hoja de cálculo de sala limpia, de código abierto y escrita en Rust. Forma parte de ArtCraft.
+	Automation in this workbook. GridCraft runs its own scripts; a file's VBA project is preserved but not executed.	Automatización de este libro. GridCraft ejecuta sus propios scripts; el proyecto VBA de un archivo se conserva, pero no se ejecuta.
+	Formula Builder	Generador de fórmulas
+	GRG Nonlinear: a local optimum of a smooth model, from the current values.	GRG no lineal: un óptimo local de un modelo suave, a partir de los valores actuales.
+	GridCraft is fully drivable by agents. Every menu item, button and gesture is a command:	Los agentes pueden controlar GridCraft por completo. Cada elemento de menú, botón y gesto es un comando:
+	Locking cells or hiding formulas has no effect until you protect the worksheet (Review › Protect Sheet).	Bloquear celdas u ocultar fórmulas no tiene efecto hasta que protejas la hoja (Revisar › Proteger hoja).
+	Return to the original worksheet to insert this picture, or cancel and choose another cell.	Vuelve a la hoja original para insertar esta imagen, o cancela y elige otra celda.
+	Simplex LP: for linear models; integer and binary constraints by branch and bound.	Simplex LP: para modelos lineales; restricciones enteras y binarias por ramificación y acotación.
+	{count} engine commands are available. See docs/mcp.md and docs/control-protocol.md.	Hay {count} comandos del motor disponibles. Consulta docs/mcp.md y docs/control-protocol.md.
